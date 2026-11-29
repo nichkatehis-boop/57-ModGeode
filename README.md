@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="logo.png" alt="ItzWarped Reference logo" width="160">
-</p>
 
 <h1 align="center">ItzWarped Reference</h1>
 
